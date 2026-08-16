@@ -18,7 +18,7 @@ namespace AirportCEOMailControl
             {
                 if (AirportCEOMailControlConfig.DebugMode.Value)
                 {
-                    AirportCEOMailControl.LogInfo("Blocked generation of contract negotiation reminder mail.");
+                    AirportCEOMailControl.LogInfo("Blocked generation of the contract negotiation reminder mail.");
                 }
                 return false;
             }
@@ -41,7 +41,7 @@ namespace AirportCEOMailControl
                     {
                         if (AirportCEOMailControlConfig.DebugMode.Value)
                         {
-                            AirportCEOMailControl.LogInfo("Blocked generation of financial report mail.");
+                            AirportCEOMailControl.LogInfo("Blocked generation of the financial report mail.");
                         }
                         return false;
                     }
@@ -51,7 +51,7 @@ namespace AirportCEOMailControl
                     {
                         if (AirportCEOMailControlConfig.DebugMode.Value)
                         {
-                            AirportCEOMailControl.LogInfo("Blocked generation of operational report mail.");
+                            AirportCEOMailControl.LogInfo("Blocked generation of the operational report mail.");
                         }
                         return false;
                     }

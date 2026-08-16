@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace AirportCEOMailControl
 {
-    [BepInPlugin("org.airportceomailcontrol.Guusje2", "AirportCEOMailControl", "1.0.0")]
+    [BepInPlugin("org.airportceomailcontrol.Guusje2", "AirportCEOMailControl", "1.0.2")]
     [BepInDependency("org.airportceomodloader.humoresque")]
     public class AirportCEOMailControl : BaseUnityPlugin
     {
