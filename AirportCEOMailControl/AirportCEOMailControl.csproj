@@ -12,8 +12,8 @@
       https://nuget.bepinex.dev/v3/index.json;
       https://nuget.samboy.dev/v3/index.json
     </RestoreAdditionalProjectSources>
-    <Authors>Humoresque, Ezekiel Ward</Authors>
-    <Copyright>© Humoresque, Ezekiel Ward 2026</Copyright>
+    <Authors>Guus Dohmen</Authors>
+    <Copyright>© Guus Dohmen 2026</Copyright>
     <Company />
   </PropertyGroup>
 

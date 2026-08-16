@@ -8,7 +8,6 @@ namespace AirportCEOMailControl
 {
     [BepInPlugin("org.airportceomailcontrol.Guusje2", "AirportCEOMailControl", "1.0.0")]
     [BepInDependency("org.airportceomodloader.humoresque")]
-    [BepInDependency("org.airportceotweakscore.zeke")]
     public class AirportCEOMailControl : BaseUnityPlugin
     {
         public static AirportCEOMailControl Instance { get; private set; }
