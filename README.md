@@ -18,7 +18,7 @@ A BepInEx mod for Airport CEO that provides control over email notifications.
 
 ## Configuration
 
-After first launch, configuration options will be available in `BepInEx\config\org.airportceomailcontrol.zeke.cfg`
+After first launch, configuration options will be available in `BepInEx\config\org.airportceomailcontrol.guusje2.cfg`
 
 ## Dependencies
 
@@ -41,9 +41,4 @@ After first launch, configuration options will be available in `BepInEx\config\o
 
 ## License
 
-Copyright © Humoresque, Ezekiel Ward 2026
-
-## Credits
-
-- Original author: Zeke
-- Contributors: [List contributors here]
+GPL
