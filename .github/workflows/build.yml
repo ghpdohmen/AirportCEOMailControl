@@ -61,9 +61,24 @@ jobs:
       - name: Create Release Archive
         run: |
           $version = "${{ github.ref_name }}"
-          Compress-Archive -Path "AirportCEOMailControl/bin/Release/net46/AirportCEOMailControl.dll" -DestinationPath "AirportCEOMailControl-$version.zip"
-        shell: pwsh
+          $modName = "Airport CEO Mail Control"
+          $stageRoot = "dist"
+          $stageDir = Join-Path $stageRoot $modName
+          $pluginsDir = Join-Path $stageDir "plugins"
 
+          if (!(Test-Path "package/ModData.json")) { throw "Missing package/ModData.json" }
+          if (!(Test-Path "package/Icon.png")) { throw "Missing package/Icon.png" }
+
+          New-Item -ItemType Directory -Path $pluginsDir -Force | Out-Null
+
+          Copy-Item "AirportCEOMailControl/bin/Release/net46/AirportCEOMailControl.dll" $pluginsDir -Force
+          Copy-Item "AirportCEOMailControl/bin/Release/net46/AirportCEOMailControl.pdb" $pluginsDir -Force
+          Copy-Item "package/ModData.json" $stageDir -Force
+          Copy-Item "package/Icon.png" $stageDir -Force
+
+          Compress-Archive -Path $stageDir -DestinationPath "AirportCEOMailControl-$version.zip" -Force
+        shell: pwsh
+        
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
